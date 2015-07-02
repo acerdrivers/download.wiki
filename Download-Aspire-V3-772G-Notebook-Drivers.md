@@ -5,8 +5,8 @@ This page are listed **Aspire V3-772G drivers**. This Acer laptop drivers for **
 ### For Windows 8.1 64 Bit
 _This drivers compatible with Windows 8.1 64 Bit_
 
-| Device        | Vendor        | Driver Name       | Version       | Size    | Download |
-| ------------- | ------------- | ----------------- | ------------- | ------- | -------- |
+| Device        | Vendor        | Driver Name       | Version | Size   | Download |
+| ------------- | ------------- | ----------------- | ------- | ------ | -------- |
 | AHCI  | Intel  | SATA AHCI Driver  | 12.0.0.1082  | 15.7 MB  | [Download](http://global-download.acer.com/GDFiles/Driver/AHCI/AHCI_Intel_12.0.0.1082_W8x64_A.zip?acerid=635034272205496816&Step1=NOTEBOOK&Step2=ASPIRE&Step3=ASPIRE%20V3-772G&OS=ALL&LC=en&BC=ACER&SC=PA_6)  |
 | AMT  | Intel  | Intel iAMT Driver  | 9.0.0.1287  | 51.4 MB  | [Download](http://global-download.acer.com/GDFiles/Driver/Audio/Audio_Realtek_6.0.1.7260_W81x64_A.zip?acerid=635533561356103370&Step1=NOTEBOOK&Step2=ASPIRE&Step3=ASPIRE%20VN7-791G&OS=ALL&LC=en&BC=ACER&SC=PA_6)  |
 | Audio  | Realtek  | Audio Driver  | 6.0.1.6865  | 165.7 MB  | [Download](http://global-download.acer.com/GDFiles/Driver/Bluetooth/Bluetooth_Atheros_3.0.0.373_W81x64_A.zip?acerid=635574238757533777&Step1=NOTEBOOK&Step2=ASPIRE&Step3=ASPIRE%20VN7-791G&OS=ALL&LC=en&BC=ACER&SC=PA_6)  |
